@@ -2,6 +2,7 @@
   "name": "web-effect",
   "version": "0.1.0",
   "description": "Framework-agnostic interactive web effect modules for vanilla, Vue, and React.",
+  "license": "MIT",
   "type": "module",
   "sideEffects": false,
   "files": [

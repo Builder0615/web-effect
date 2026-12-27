@@ -8,7 +8,7 @@
 [![Vue 3][vue-shield]][vue-url]
 [![React][react-shield]][react-url]
 [![Vite][vite-shield]][vite-url]
-[![License: Not specified][license-shield]](#license)
+[![License: MIT][license-shield]][license-url]
 
 <!-- PROJECT LOGO -->
 <br />
@@ -80,8 +80,6 @@
     <li><a href="#roadmap">路线图 / Roadmap</a></li>
     <li><a href="#contributing">贡献 / Contributing</a></li>
     <li><a href="#license">许可证 / License</a></li>
-    <li><a href="#contact">联系方式 / Contact</a></li>
-    <li><a href="#acknowledgments">致谢 / Acknowledgments</a></li>
   </ol>
 </details>
 
@@ -908,40 +906,20 @@ npm run check
 
 <!-- LICENSE -->
 <a id="license"></a>
-## 许可证
+## 许可证 / License
 
-本仓库当前未包含 `LICENSE` 文件，`package.json` 也未声明 `license` 字段，因此尚未授予开源使用许可。若后续采用某种开源许可证，请添加 `LICENSE` 文件，并同步更新 `package.json` 与本节内容。
-
-<p align="right">(<a href="#readme-top">返回顶部</a>)</p>
-
-<!-- CONTACT -->
-<a id="contact"></a>
-## 联系方式
-
-- **作者**：Builder（[@Builder0615](https://github.com/Builder0615)）
-- **项目仓库**：[Builder0615/web-effect](https://github.com/Builder0615/web-effect)
-- **问题反馈**：[GitHub Issues](https://github.com/Builder0615/web-effect/issues)
-
-<p align="right">(<a href="#readme-top">返回顶部</a>)</p>
-
-<!-- ACKNOWLEDGMENTS -->
-<a id="acknowledgments"></a>
-## 致谢
-
-- [Best-README-Template](https://github.com/othneildrew/Best-README-Template) 提供 README 结构与排版参考。
-- [TypeScript](https://www.typescriptlang.org/)、[Vite](https://vite.dev/)、[Vue](https://vuejs.org/)、[React](https://react.dev/)、[Vitest](https://vitest.dev/) 与 [tsup](https://tsup.egoist.dev/) 提供开发、构建与测试基础设施。
-- [MDN Web Docs](https://developer.mozilla.org/) 提供 Canvas 与 Web API 文档。
-- 所有效果演示 GIF 均由本项目内真实模块画面录制。
+本项目采用 [MIT License](LICENSE) 开源发布。你可以在保留版权声明与许可声明的前提下，自由使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本。完整条款见 [LICENSE](LICENSE)。
 
 <p align="right">(<a href="#readme-top">返回顶部</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [repo-url]: https://github.com/Builder0615/web-effect
 [issues-url]: https://github.com/Builder0615/web-effect/issues
+[license-url]: https://github.com/Builder0615/web-effect/blob/main/LICENSE
 [stars-shield]: https://img.shields.io/github/stars/Builder0615/web-effect?style=for-the-badge
 [forks-shield]: https://img.shields.io/github/forks/Builder0615/web-effect?style=for-the-badge
 [issues-shield]: https://img.shields.io/github/issues/Builder0615/web-effect?style=for-the-badge
-[license-shield]: https://img.shields.io/badge/License-Not%20specified-lightgrey?style=for-the-badge
+[license-shield]: https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge
 [typescript-shield]: https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white
 [typescript-url]: https://www.typescriptlang.org/
 [vite-shield]: https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white
