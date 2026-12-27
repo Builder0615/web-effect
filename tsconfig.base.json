@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "web-effect": [
+        "./src/index.ts"
+      ],
+      "web-effect/core": [
+        "./src/core/index.ts"
+      ],
+      "web-effect/vanilla": [
+        "./src/adapters/vanilla/index.ts"
+      ],
+      "web-effect/react": [
+        "./src/adapters/react/index.tsx"
+      ],
+      "web-effect/vue": [
+        "./src/adapters/vue/index.ts"
+      ],
+      "web-effect/effects/*": [
+        "./src/effects/*/index.ts"
+      ]
+    }
+  }
+}
+

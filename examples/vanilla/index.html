@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanilla Demo · Web Effect</title>
+    <link rel="stylesheet" href="/shared/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="/">
+          <span class="brand-mark">✦</span>
+          <span>Web Effect</span>
+        </a>
+        <nav class="nav" aria-label="Demo navigation">
+          <a href="/vanilla/" aria-current="page">Vanilla</a>
+          <a href="/vue/">Vue</a>
+          <a href="/react/">React</a>
+        </nav>
+      </header>
+
+      <main>
+        <div class="demo-intro">
+          <div>
+            <p class="eyebrow">Vanilla HTML</p>
+            <h1>直接挂载。</h1>
+          </div>
+          <p class="lede">
+            只依赖 DOM API。mountEffect() 会创建控制器，并负责尺寸监听、页面可见性与资源销毁。
+          </p>
+        </div>
+
+        <section class="demo-grid" aria-label="Effect modules">
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>Snow</h2>
+                <p>飘雪效果 · 移动鼠标吹散雪花，点击起风</p>
+              </div>
+              <span class="module-tag">effects/snow</span>
+            </header>
+            <div id="snow-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>Pixel Reef</h2>
+                <p>像素海洋 · 纯视觉效果 · 点击海洋生物收集珍珠</p>
+              </div>
+              <span class="module-tag">effects/ascii</span>
+            </header>
+            <div id="ascii-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>墨韵</h2>
+                <p>水墨效果 · 移动指针留痕，点击晕开墨团</p>
+              </div>
+              <span class="module-tag">effects/ink</span>
+            </header>
+            <div id="ink-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>雨滴池塘</h2>
+                <p>水波效果 · 自动细雨落下，点击激起多层涟漪</p>
+              </div>
+              <span class="module-tag">effects/ripple</span>
+            </header>
+            <div id="ripple-stage" class="effect-stage effect-stage-mist"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>点阵涟漪</h2>
+                <p>点阵效果 · 指针牵引点阵，点击扩散脉冲</p>
+              </div>
+              <span class="module-tag">effects/halftone</span>
+            </header>
+            <div id="halftone-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>万花筒笔迹</h2>
+                <p>万花筒效果 · 拖拽绘制对称笔迹，点击绽放花瓣</p>
+              </div>
+              <span class="module-tag">effects/kaleidoscope</span>
+            </header>
+            <div id="kaleidoscope-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>铁屑磁场</h2>
+                <p>磁场效果 · 指针牵引铁屑，点击翻转磁极</p>
+              </div>
+              <span class="module-tag">effects/ferrofield</span>
+            </header>
+            <div id="ferrofield-stage" class="effect-stage"></div>
+          </article>
+
+          <article class="stage-card">
+            <header class="stage-header">
+              <div>
+                <h2>共振摆</h2>
+                <p>摆阵效果 · 指针牵引悬摆，点击触发谐波</p>
+              </div>
+              <span class="module-tag">effects/pendulum</span>
+            </header>
+            <div id="pendulum-stage" class="effect-stage"></div>
+          </article>
+        </section>
+
+        <output id="lifecycle-status" class="status-line">Waiting for effect mounts…</output>
+      </main>
+    </div>
+    <script type="module" src="/vanilla/main.ts"></script>
+  </body>
+</html>
+

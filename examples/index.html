@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Live interactive effect gallery with vanilla, Vue, and React integrations."
+    />
+    <title>Web Effect · 交互动画效果库</title>
+    <link rel="stylesheet" href="/shared/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="/">
+          <span class="brand-mark">✦</span>
+          <span>Web Effect</span>
+        </a>
+        <nav class="nav" aria-label="Demo navigation">
+          <a href="/" aria-current="page">效果列表</a>
+          <a href="/vanilla/">Vanilla</a>
+          <a href="/vue/">Vue</a>
+          <a href="/react/">React</a>
+        </nav>
+      </header>
+
+      <main>
+        <p class="eyebrow">Framework-agnostic · Module-first</p>
+        <h1>交互动画，一套核心，三种用法。</h1>
+        <p class="lede">
+          每个效果都是独立模块，原生网页、Vue SPA 与 React SPA 共享同一套生命周期与配置模型。
+          当前包含 Snow、Pixel Reef、墨韵、雨滴池塘、点阵涟漪、万花筒笔迹、铁屑磁场与共振摆。
+        </p>
+
+        <section class="effect-section" aria-labelledby="effect-list-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Live gallery</p>
+              <h2 id="effect-list-title">效果列表</h2>
+            </div>
+            <p>封面实时渲染效果，移入查看详情并进入全屏示范。</p>
+          </div>
+
+          <div class="effect-grid">
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="snow-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/snow/"
+                  aria-label="查看 Snow 详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Canvas particles</p>
+                  <h3>Snow</h3>
+                  <p>飘雪效果 · 移动指针吹散雪花，点击触发阵风</p>
+                </div>
+                <span class="module-tag">effects/snow</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover effect-card-cover-dark">
+                <div id="pixel-reef-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/pixel-reef/"
+                  aria-label="查看 Pixel Reef 详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Pixel ocean game</p>
+                  <h3>Pixel Reef</h3>
+                  <p>像素海洋 · 点击海洋生物、投喂鱼群并收集珍珠</p>
+                </div>
+                <span class="module-tag">effects/ascii</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="ink-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/ink/"
+                  aria-label="查看墨韵详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Generative ink</p>
+                  <h3>墨韵</h3>
+                  <p>水墨效果 · 移动指针留下墨迹，点击晕开墨团</p>
+                </div>
+                <span class="module-tag">effects/ink</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover effect-card-cover-mist">
+                <div id="ripple-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/ripple/"
+                  aria-label="查看雨滴池塘详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Realtime water</p>
+                  <h3>雨滴池塘</h3>
+                  <p>水波效果 · 自动细雨落下，点击激起多层涟漪</p>
+                </div>
+                <span class="module-tag">effects/ripple</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="halftone-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/halftone/"
+                  aria-label="查看点阵涟漪详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Generative dot field</p>
+                  <h3>点阵涟漪</h3>
+                  <p>点阵效果 · 指针牵引点阵，点击扩散脉冲</p>
+                </div>
+                <span class="module-tag">effects/halftone</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="kaleidoscope-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/kaleidoscope/"
+                  aria-label="查看万花筒笔迹详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Kaleidoscope strokes</p>
+                  <h3>万花筒笔迹</h3>
+                  <p>万花筒效果 · 移动或拖拽绘制对称笔迹，点击绽放花瓣</p>
+                </div>
+                <span class="module-tag">effects/kaleidoscope</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="ferrofield-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/ferrofield/"
+                  aria-label="查看铁屑磁场详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Magnetic filaments</p>
+                  <h3>铁屑磁场</h3>
+                  <p>磁场效果 · 指针牵引铁屑，点击翻转磁极并扩散脉冲</p>
+                </div>
+                <span class="module-tag">effects/ferrofield</span>
+              </div>
+            </article>
+
+            <article class="effect-card">
+              <div class="effect-card-cover">
+                <div id="pendulum-preview" class="effect-card-stage" aria-hidden="true"></div>
+                <a
+                  class="effect-card-link"
+                  href="/demo/pendulum/"
+                  aria-label="查看共振摆详情并进入全屏示范"
+                >
+                  <span class="effect-card-action">查看详情 <span aria-hidden="true">→</span></span>
+                </a>
+              </div>
+              <div class="effect-card-meta">
+                <div>
+                  <p class="eyebrow">Kinetic pendulums</p>
+                  <h3>共振摆</h3>
+                  <p>摆阵效果 · 指针牵引悬摆，点击触发谐波共振</p>
+                </div>
+                <span class="module-tag">effects/pendulum</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="framework-section" aria-labelledby="framework-demos-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Integration demos</p>
+              <h2 id="framework-demos-title">框架示例</h2>
+            </div>
+            <p>同一套效果模块，分别接入原生页面、Vue 与 React。</p>
+          </div>
+
+          <div class="framework-grid">
+            <a class="demo-card" href="/vanilla/">
+              <div>
+                <p class="eyebrow">01 · Direct mount</p>
+                <h2>Vanilla HTML</h2>
+                <p>通过一个 mountEffect() 函数直接挂载到 DOM 容器，无需任何框架运行时。</p>
+              </div>
+              <span class="card-arrow">打开示例 →</span>
+            </a>
+
+            <a class="demo-card" href="/vue/">
+              <div>
+                <p class="eyebrow">02 · Vue 3</p>
+                <h2>Vue SPA</h2>
+                <p>使用通用 Effect 组件，响应式更新选项并自动处理组件卸载清理。</p>
+              </div>
+              <span class="card-arrow">打开示例 →</span>
+            </a>
+
+            <a class="demo-card" href="/react/">
+              <div>
+                <p class="eyebrow">03 · React 18+</p>
+                <h2>React SPA</h2>
+                <p>使用通用 Effect 组件，兼容 StrictMode 重复挂载，并暴露生命周期事件。</p>
+              </div>
+              <span class="card-arrow">打开示例 →</span>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/overview.ts"></script>
+  </body>
+</html>
+
